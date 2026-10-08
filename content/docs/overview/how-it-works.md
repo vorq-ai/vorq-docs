@@ -60,7 +60,7 @@ A job ends for exactly one reason: `settled`, `cancelled`, `expired`, `provider_
 | Window | SDK alias | Typical use |
 |---|---|---|
 | `"1h"` | `async` | Interactive-ish work: minutes, up to an hour. |
-| `"24h"` | `batch` | Bulk work: up to 24 hours. |
+| `"24h"` | `batch` | Bulk work: minutes to several hours, 24 hours at most. |
 
 ## Models
 
