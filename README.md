@@ -1,6 +1,6 @@
 # VORQ Docs
 
-Source of [docs.vorq.co](https://docs.vorq.co) — the documentation for the VORQ async inference exchange.
+Source of [docs.vorq.co](https://docs.vorq.co) — the documentation for the VORQ inference exchange.
 
 The site is built with [Fumadocs](https://fumadocs.dev) as a static Next.js export. Each VORQ repository owns its documentation in its own `docs/` folder; this repository pulls those folders together at build time and publishes one site.
 
