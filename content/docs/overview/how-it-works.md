@@ -81,7 +81,7 @@ The coordinator has no live `/v1/chat/completions`; that route is served only by
 
 ## Sync calls
 
-A provider can serve its chat models on its own endpoint, `https://<name>.vorq.co/v1`. You call it directly, the answer streams back at once, and there is no job, no order and no transaction per call. The coordinator lists each provider's endpoint and sync rates, and the SDKs pick the cheapest for a model.
+A provider can serve its chat models on its own endpoint, `https://<name>.provider.vorq.co/v1`. You call it directly, the answer streams back at once, and there is no job, no order and no transaction per call. The coordinator lists each provider's endpoint and sync rates, and the SDKs pick the cheapest for a model.
 
 **How a call is paid.**
 
