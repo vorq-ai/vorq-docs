@@ -13,6 +13,8 @@ export const metadata: Metadata = {
   title: { default: appName, template: `%s | ${appName}` },
   description:
     'Documentation for the VORQ async inference exchange: client SDKs, provider daemon, coordinator API and contracts.',
+  // './' resolves against each page's own path, so the http copy names the https page as the main one.
+  alternates: { canonical: './' },
   icons: { icon: '/favicon.svg' },
 };
 
